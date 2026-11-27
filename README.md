@@ -1,6 +1,6 @@
-# Technician Payroll Management
+# Payroll Management System
 
-An Excel and VBA application that turns technician timesheet CSVs into weekly payroll reports. Managers can review hours and gross pay, export a combined PDF, and create separate PDF and Excel reports for each technician.
+Payroll Management System is an Excel and VBA application that turns technician timesheet CSVs into weekly payroll reports. Managers can review hours and gross pay, export a combined PDF, and create separate PDF and Excel reports for each technician.
 
 ## Run the demo
 
